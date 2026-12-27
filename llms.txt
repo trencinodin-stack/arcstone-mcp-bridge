@@ -6,7 +6,7 @@
 - **Status:** `FROZEN / PHASE 2 READY (C_ops = 0)`
 - **Upstream Anchor:** `A-77-DELTA-SHIELD-LOCKED`
 - **Memory & Safety Clamps:** `M_alloc = 0 B`, `S_max <= 4096 B`, `D(a) = DENY => Delta_external(a) = 0`
-- **Architectural Role:** Offline/sandbox evaluation and compliance mapping shell driven by swappable declarative YAML Domain Profile Packs. Distinct from `arcstone-mcp-sidecar` (`v0.1.0-canonical`), which gates live runtime MCP tool invocations.
+- **Architectural Role:** Offline/sandbox evaluation and compliance mapping shell driven by swappable declarative YAML Domain Profile Packs. Distinct from `arcstone-mcp-sidecar` (baseline freeze / `v0.1.0-freeze`, not a live MCP proxy; local Rust boundary reference).
 
 ## Repository Structure
 - [README.md](README.md): Quickstart commands, client `mcpServers` configuration, architectural isolation guarantees, and MCP primitive reference.
