@@ -1,7 +1,7 @@
 # AGENTS.md — Autonomous Agent & Evaluator Navigation Contract
 
 **Repository:** `trencinodin-stack/arcstone-mcp-bridge` (`v0.1.0`)  
-**Specification:** `ARC-SPEC-2026-MCP-01 (REV-00)` | **Suite Baseline:** `v1.4.6-EXEC`  
+**Specification:** `ARC-SPEC-2026-MCP-01 (REV-00)` | **Suite Baseline:** `v1.3.1-LOCKED` *(v3.11 hygiene; no re-tag)*  
 **Master Epistemic Anchor:** `A-77-DELTA-SHIELD-LOCKED`  
 **Operational Posture:** `FROZEN / PHASE 2 READY (C_ops = 0)`
 
@@ -11,7 +11,7 @@
 1. **Read-Only Evaluation Shell Only:** `arcstone-mcp-bridge` is an offline/sandbox conformance, simulation, and ITGC diligence server. Never configure it with production payment rail credentials, live physical actuator keys, or mutable production state (Invariant I3: `untrusted producer != protected resource`).
 2. **Do Not Confuse with `arcstone-mcp-sidecar`:**
    - `arcstone-mcp-bridge` (`v0.1.0`) = offline/sandbox evaluation, ARB/ORM memo generation, and `cargo test --locked` conformance auditing.
-   - `arcstone-mcp-sidecar` (`v0.1.0-canonical`) = live runtime MCP execution boundary proxy enforcing single-use capability claims (`I1–I3`).
+   - `arcstone-mcp-sidecar` (baseline freeze / `v0.1.0-freeze` reference artifact; not a live MCP proxy) = local Rust execution-boundary reference (I1-I3).
 3. **Zero Upstream Kernel Mutation (`C_ops = 0`):** Never modify frozen upstream Rust crates (`arcstone-treasury-bind`, `domain-projection-spec`, `arcstone-continuity-core`) or Coq `8.18.0` proofs to accommodate domain-specific vocabulary. Add new regulated verticals solely by cloning a declarative YAML file under `profiles/*.yaml`.
 
 ---
